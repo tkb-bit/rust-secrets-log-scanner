@@ -1,0 +1,8 @@
+Nov 30 10:12:01 auth sshd[201]: Failed password for invalid user admin from 198.51.100.44 port 55210 ssh2
+Nov 30 10:12:03 auth sshd[201]: Failed password for invalid user root from 198.51.100.44 port 55211 ssh2
+Nov 30 10:12:04 auth sshd[201]: Failed password for invalid user deploy from 198.51.100.44 port 55212 ssh2
+Nov 30 10:12:05 auth sshd[201]: Failed password for invalid user ubuntu from 198.51.100.44 port 55213 ssh2
+Nov 30 10:12:09 auth nginx[88]: 401 Unauthorized client 203.0.113.19 POST /api/login
+Nov 30 10:12:11 auth nginx[88]: 401 Unauthorized client 203.0.113.19 POST /api/login
+Nov 30 10:12:12 auth nginx[88]: 401 Unauthorized client 203.0.113.19 POST /api/login
+Nov 30 10:14:00 auth sshd[205]: Accepted publickey for deploy from 10.0.1.5 port 44120 ssh2
